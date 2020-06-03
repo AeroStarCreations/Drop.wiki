@@ -13,6 +13,18 @@ Purchases can be made from 2 locations:
 | Name | Description | Identifier | Price |
 | ---- | ----------- | ---------- | ----- |
 | Remove Ads  | Permanently remove ads from Drop and receive bonus items | `com.aerostarcreations.drop.RemoveAds` | $1.99 |
+| Shield 1 | Receive * shields | `com.aerostarcreations.drop.shield1` | $0.99 |
+| Life 1 | Receive * lives | `com.aerostarcreations.drop.life1` | $0.99 |
+| Shield 5 | Receive * shields | `com.aerostarcreations.drop.shield5` | $4.99 |
+| Life 5 | Receive * lives | `com.aerostarcreations.drop.life5` | $4.99 |
+| Shield 10 | Receive * shields | `com.aerostarcreations.drop.shield10` | $9.99 |
+| Life 10 | Receive * lives | `com.aerostarcreations.drop.life10` | $9.99 |
+| Shield 20 | Receive * shields | `com.aerostarcreations.drop.shield20` | $19.99 |
+| Life 20 | Receive * lives | `com.aerostarcreations.drop.life20` | $19.99 |
+| Shield 50 | Receive * shields | `com.aerostarcreations.drop.shield50` | $49.99 |
+| Life 50 | Receive * lives | `com.aerostarcreations.drop.life50` | $49.99 |
+| Shield 100 | Receive * shields | `com.aerostarcreations.drop.shield100` | $99.99 |
+| Life 100 | Receive * lives | `com.aerostarcreations.drop.life100` | $99.99 |
 
 ***
 
