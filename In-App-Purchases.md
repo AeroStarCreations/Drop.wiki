@@ -10,6 +10,12 @@ Purchases can be made from 2 locations:
 
 ***
 
+| Name | Description | Identifier | Price |
+| ---- | ----------- | ---------- | ----- |
+| Remove Ads  | Permanently remove ads from Drop and receive bonus items | `com.aerostarcreations.drop.RemoveAds` | $1.99 |
+
+***
+
 ### Workflow
 1) click purchase
 2) begin Google/Apple transaction
