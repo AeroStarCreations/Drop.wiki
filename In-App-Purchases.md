@@ -12,7 +12,7 @@ Purchases can be made from 2 locations:
 
 | Name | Description | Identifier | Price |
 | ---- | ----------- | ---------- | ----- |
-| Remove Ads  | Permanently remove ads from Drop and receive 2 lives and 4 shields | `com.aerostarcreations.drop.adsbundle` | $1.99 |
+| Remove Ads  | Permanently remove ads from Drop and receive 2 lives and 4 shields | `com.aerostarcreations.drop.adsbundle` | $2.99 |
 | Shield 1 | Receive * shields | `com.aerostarcreations.drop.shield1` | $0.99 |
 | Life 1 | Receive * lives | `com.aerostarcreations.drop.life1` | $0.99 |
 | Shield 5 | Receive * shields | `com.aerostarcreations.drop.shield5` | $4.99 |
