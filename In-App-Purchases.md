@@ -42,3 +42,6 @@ Purchases can be made from 2 locations:
 * Check if IAP's are enabled on the device
 * Implement logic for restoring purchase
 * Maintain identical product identifiers across all stores and code
+
+### Future Work
+* Consider using the [Badger plugin](http://happymongoosegames.co.uk/iapbadger.php)
