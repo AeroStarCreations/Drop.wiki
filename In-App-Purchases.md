@@ -1,5 +1,6 @@
 ### Important links
 [Solar2D documentation](https://docs.coronalabs.com/guide/monetization/IAP/index.html)
+[Testing on iOS](https://forums.solar2d.com/t/quick-question-about-using-test-flight-and-testing-iaps/344959)
 
 ***
 
