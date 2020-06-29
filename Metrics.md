@@ -1,7 +1,9 @@
 ### Overview
-Metrics are configured using PlayFab, which calls them "Analytics". There are two types of metrics in Drop: player events and title events. An example title event is an exception when reading leaderboard values. An example player event is starting a new game.
+PlayFab is not used for metrics because PlayFab will only persist data for 7 or 30 days. Any longer would cost money.
 
-### Player Events
+Flurry is used as a free alternative
+
+### Events
 * facebook click
 * twitter click
 * twitter post
@@ -18,5 +20,3 @@ Metrics are configured using PlayFab, which calls them "Analytics". There are tw
 * watch ad click
 * achievement claimed
 * settings visit
-
-### Title Events
